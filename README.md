@@ -12,11 +12,11 @@ AI graduate (B.Sc. in Artificial Intelligence, Al-Zaytoonah University of Jordan
 
 ## 🚀 Projects
 
-### [AI-Based Stroke Risk Prediction System](https://github.com/Mohammad-A-Rihan/stroke-risk-prediction)
-Graduation project (team of 3). A machine learning pipeline built on a Kaggle healthcare dataset of 43,400 records (only 1.8% stroke cases).
-- Data cleaning and preprocessing: missing values, outliers, scaling and encoding, plus exploratory data analysis
-- Compared Logistic Regression, Random Forest, SVM and XGBoost, using SMOTE to handle class imbalance
-- Prioritized recall for the medical context: the final Logistic Regression model reached 76% recall on the test set with an AUC-ROC of 0.83
+### [StrokeSense AI - Stroke Risk Prediction System](https://github.com/Mohammad-A-Rihan/stroke-risk-prediction)
+Graduation project (team of 3). A complete system: a machine learning model with a Flask web application.
+- Trained on a Kaggle healthcare dataset of 43,400 records (only 1.8% stroke cases), with data cleaning, outlier handling and SMOTE for class imbalance
+- Compared Logistic Regression, Random Forest, SVM and XGBoost, prioritizing recall for the medical context: the final Logistic Regression model reached 76% recall on the test set with an AUC-ROC of 0.83
+- Web interface for risk prediction, a medical chatbot, and automatic extraction of patient data from lab reports (image or PDF) using an LLM
 
 ### [FIFA World Cup Qatar 2022 - Stadiums Website](https://github.com/Mohammad-A-Rihan/qatar-world-cup-website)
 A multi-page website built with HTML, CSS and JavaScript. [Live demo](https://mohammad-a-rihan.github.io/qatar-world-cup-website/)
